@@ -1,7 +1,9 @@
-> *Note, Prometheus has been thoroughly tested on Raspberry Pi 3B. Although there is no reason why it shouldn't work on other devices as well, I cannot guarantee it will work on your device if it is not Raspberry Pi 3B.*
+> *These contain instructions for installing and running the Golang Web Servers for either a Docker based environment, or on top of Ubuntu 16.04 LTS.*
 
 # Pre-Requisites
-You should start this step with a Raspberry Pi 3B with a fresh Raspbian installation that has internet access. I will not cover this step as there are numerous articles online that detail how this can be done. [This](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) is a good place to start.
+
+We suggest using the [Docker-Compose method]() if possible (as it will let you do this most efficiently).
+
 
 > *Although not tested, I don't see any reason Raspbian Lite, DietPi, or any other distribution wouldn't work. However, if you are unsure, just stick to installing regular Raspbian on top of Raspberry Pi 3B as it will be much easier to troubleshoot using online resources as Raspbian is the most commonly installed OS on Raspberry Pi. The only scenario I can think in which these so called "lighter" OS's would come in handy is if you were using RPi Zero/RPi Zero W.*
 
